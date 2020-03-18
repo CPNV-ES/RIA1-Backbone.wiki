@@ -1,5 +1,7 @@
 # Architecture dependencies
 
+![Architecture dependencies](https://github.com/CPNV-ES/RIA1-Backbone/blob/develop/documentation/dependencies/software-dependencies.jpg)
+
 # Software dependencies
 Backbone's dependencies are Jquery and Underscore that are two js modules.
 
