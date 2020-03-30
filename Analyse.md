@@ -1,9 +1,6 @@
 # Analyse DOM
 ![DOM](https://github.com/CPNV-ES/RIA1-Backbone/blob/develop/documentation/dom/Dom_Trivago_2020.png)
 
-    RIA1 - Backbone
-    12.02.2020
-
 # Graphical User Interface analyses
 
 ## Mockup
