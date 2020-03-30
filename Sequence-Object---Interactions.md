@@ -1,0 +1,1 @@
+[Sequence_Views](https://backbonejs.org/docs/images/intro-views.svg)
