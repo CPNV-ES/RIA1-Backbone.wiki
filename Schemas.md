@@ -13,4 +13,4 @@
 # Objects interactions
 ![Sequence_Views](https://backbonejs.org/docs/images/intro-views.svg)
 
-La création d'une vue en Backbone.js se fait grâce à l'instanciation d'une classe "View" qui hérite du modèle "Backbone.View". Nous devons à l'intérieur de l'object créé, spécifier l’élément (el:) qui servira "d'affichage" pour notre vue, il faudra aussi à l'intérieur une fonction pour "render" qui va effectuer le rendu du template afin de construire la vue. 
+La création d'une vue en Backbone.js se fait grâce à l'instanciation d'une classe "View" qui hérite du modèle "Backbone.View". Nous devons à l'intérieur de l'object créé, spécifier l’élément (el:) qui servira "d'affichage" pour notre vue, il faudra aussi à l'intérieur, une fonction pour "render" qui va effectuer le rendu du template afin de construire la vue. 
