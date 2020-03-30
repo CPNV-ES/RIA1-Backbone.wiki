@@ -18,7 +18,7 @@ It allows the user to :
 - select the currencie
 - select the language
 
-![trivago menu](https://github.com/CPNV-ES/RIA1-Backbone/tree/master/documentation/Mockup%20and%20responsive/Trivago-Menu-Analyse.gif)
+![trivago menu](https://github.com/CPNV-ES/RIA1-Backbone/blob/master/documentation/Mockup%20and%20responsive/Trivago-Menu-Analyse.gif)
 
 ### 2. Search bar
 The search bar allows to :
