@@ -2,7 +2,7 @@
 ![sequence](https://github.com/CPNV-ES/RIA1-Backbone/blob/master/documentation/Diagram/Sequence/ChangeLanguage/Sequence%20Diagram.png)
 
 # Sequence Load Home Page
-![sequence](https://github.com/CPNV-ES/RIA1-Backbone/blob/master/documentation/Diagram/Sequence/HomePage/Sequence%20Diagram0.png)
+![sequence](https://github.com/CPNV-ES/RIA1-Backbone/blob/master/documentation/Diagram/Sequence/HomePage/Sequence%20HomePage.png)
 ## Objects interactions
 ![Sequence_Views](https://backbonejs.org/docs/images/intro-views.svg)
 
