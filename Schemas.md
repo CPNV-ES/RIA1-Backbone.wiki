@@ -9,3 +9,6 @@
 
 # Change device
 ![changeDevice](https://github.com/CPNV-ES/RIA1-Backbone/blob/develop/documentation/Diagram/Sequence/ChangeDevice/Sequence%20Diagram0.png)
+
+# Objects interactions
+![Sequence_Views](https://backbonejs.org/docs/images/intro-views.svg)
