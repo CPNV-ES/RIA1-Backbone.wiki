@@ -6,3 +6,6 @@
 
 # Class OOP
 ![class OOP](https://github.com/CPNV-ES/RIA1-Backbone/blob/develop/documentation/Diagram/Class/OOP/Class%20Diagram0.png)
+
+# Change device
+![changeDevice](https://github.com/CPNV-ES/RIA1-Backbone/blob/develop/documentation/Diagram/Sequence/ChangeDevice/Sequence%20Diagram0.png)
